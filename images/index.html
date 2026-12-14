@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inkline Studio — Calm books, paper journals, quiet planners</title>
+<meta name="description" content="Inkline Studio designs calm paperback journals and gift books, made by a small studio of designers in the United Kingdom.">
+<meta name="p:domain_verify" content="e9b45455ac59b5a760ae5aa92aeabd86"/>
+<link rel="canonical" href="https://inklinestudio.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inkline Studio">
+<meta property="og:title" content="Inkline Studio: Calm books and thoughtful gift books">
+<meta property="og:description" content="Calm journals, funny gift books, large print puzzle books and pep-talk books for life's big moments. Designed in the United Kingdom.">
+<meta property="og:url" content="https://inklinestudio.co.uk/">
+<meta property="og:image" content="https://inklinestudio.co.uk/images/og-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Inkline Studio", "url": "https://inklinestudio.co.uk/", "logo": "https://inklinestudio.co.uk/images/inkline-logo.png", "email": "hello@inklinestudio.co.uk", "sameAs": ["https://www.instagram.com/inklinestudiouk/", "https://www.tiktok.com/@inklinestudiouk", "https://uk.pinterest.com/inklinestudiouk/"]}, {"@type": "WebSite", "name": "Inkline Studio", "url": "https://inklinestudio.co.uk/"}]}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1B2240;
+    --navy-warm: #21284A;
+    --cream: #F5EFE0;
+    --cream-soft: #EBE2CD;
+    --rule: rgba(245, 239, 224, 0.4);
+    --rule-dark: rgba(27, 34, 64, 0.3);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    color: var(--navy);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  section { padding: 100px 24px; position: relative; }
+  .container { max-width: 960px; margin: 0 auto; }
+  .narrow { max-width: 640px; margin: 0 auto; }
+  .wordmark {
+    font-size: 14px; letter-spacing: 0.3em; text-transform: uppercase;
+    font-weight: 400; text-align: center;
+  }
+  .wordmark::after {
+    content: ''; display: block; width: 60px; height: 1px;
+    background: currentColor; margin: 12px auto 0; opacity: 0.6;
+  }
+  .rule { width: 80px; height: 1px; background: currentColor; margin: 32px auto; opacity: 0.4; }
+  .hedera { font-style: italic; font-size: 28px; text-align: center; margin: 24px auto; opacity: 0.7; }
+  h1, h2, h3 { font-weight: 400; }
+  h1 {
+    font-size: clamp(36px, 6vw, 64px); line-height: 1.15;
+    font-style: italic; text-align: center; margin: 32px 0;
+  }
+  h2 {
+    font-size: clamp(28px, 4vw, 44px); line-height: 1.2;
+    font-style: italic; text-align: center; margin-bottom: 24px;
+  }
+  h3 { font-size: 22px; line-height: 1.3; font-style: italic; }
+  p { margin: 1em 0; }
+  p.lead {
+    font-size: 22px; line-height: 1.5; text-align: center;
+    font-style: italic; opacity: 0.95;
+  }
+  .btn {
+    display: inline-block; padding: 14px 36px; font-family: inherit;
+    font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid currentColor;
+    background: transparent; transition: all 0.2s ease; cursor: pointer;
+  }
+  .btn:hover { opacity: 0.7; }
+  .btn-primary { background: var(--cream); color: var(--navy); border: 1px solid var(--cream); }
+  .btn-primary:hover { background: transparent; color: var(--cream); opacity: 1; }
+  .btn-on-cream { background: var(--navy); color: var(--cream); border: 1px solid var(--navy); }
+  .btn-on-cream:hover { background: transparent; color: var(--navy); opacity: 1; }
+
+  /* HERO */
+  .hero {
+    background: var(--navy); color: var(--cream);
+    min-height: 48vh; display: flex; flex-direction: column;
+    justify-content: center; text-align: center; padding: 60px 24px 36px;
+  }
+  .hero .wordmark { color: var(--cream); margin-bottom: 32px; }
+  .hero h1 { color: var(--cream); }
+  .hero p.lead { color: var(--cream-soft); max-width: 540px; margin: 24px auto 48px; }
+  .hero .hedera { color: var(--cream); margin-top: 26px; }
+
+  /* BOOKS */
+  .books { background: var(--cream); color: var(--navy); }
+  .books .section-label {
+    text-align: center; font-size: 13px; letter-spacing: 0.25em;
+    text-transform: uppercase; opacity: 0.6; margin-bottom: 12px;
+  }
+  .books-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 60px 40px; margin-top: 60px;
+  }
+  .books-grid-2 {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 60px 40px; margin-top: 60px;
+  }
+  .books-grid-4 {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 60px 40px; margin-top: 60px;
+  }
+  .book { text-align: center; }
+  .book-cover {
+    width: 100%; aspect-ratio: 2/3; background: transparent;
+    overflow: visible; margin-bottom: 24px;
+    box-shadow: none;
+    position: relative;
+    display: flex; align-items: flex-end; justify-content: center;
+  }
+  .book-cover img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .book-cover.clickable {
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+  }
+  .book-cover.clickable:hover {
+    box-shadow: 0 8px 32px rgba(27, 34, 64, 0.2);
+  }
+  .book-cover.clickable img {
+    transition: transform 0.4s ease;
+  }
+  .book-cover.clickable:hover img {
+    transform: scale(1.03);
+  }
+  /* Peek hint overlay */
+  .peek-hint {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(transparent, rgba(27,34,64,0.82));
+    padding: 28px 12px 14px;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    opacity: 0; transition: opacity 0.25s ease;
+    pointer-events: none;
+  }
+  .book-cover.clickable:hover .peek-hint { opacity: 1; }
+  .peek-hint span {
+    color: var(--cream); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+  }
+  .book h3 { font-style: italic; font-size: 19px; margin-bottom: 4px; }
+  .book .meta { font-size: 13px; letter-spacing: 0.05em; opacity: 0.55; margin: 4px 0 12px; }
+  .book a {
+    color: var(--navy); text-decoration: none; font-size: 13px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    border-bottom: 1px solid currentColor; padding-bottom: 2px;
+    transition: opacity 0.2s ease;
+  }
+  .book a:hover { opacity: 0.6; }
+
+  /* ABOUT */
+  .about { background: var(--navy); color: var(--cream); }
+  .about .wordmark { color: var(--cream); }
+  .about h2 { color: var(--cream); }
+  .about p { color: var(--cream-soft); font-size: 19px; line-height: 1.7; }
+  .about .hedera { color: var(--cream); }
+
+  /* FOR TEAMS */
+  .for-teams { background: var(--cream); color: var(--navy); }
+  .for-teams h2 { color: var(--navy); }
+  .for-teams p { font-size: 18px; line-height: 1.7; }
+  .for-teams .center { text-align: center; }
+  .for-teams a.email {
+    display: inline-block; margin-top: 24px; color: var(--navy);
+    text-decoration: none; font-style: italic; font-size: 20px;
+    border-bottom: 1px solid currentColor; padding-bottom: 4px;
+  }
+
+  /* NEWSLETTER */
+  .newsletter { background: var(--navy); color: var(--cream); text-align: center; }
+  .newsletter h2 { color: var(--cream); }
+  .newsletter p { color: var(--cream-soft); }
+  .newsletter .form-area {
+    margin-top: 40px; padding: 32px; border: 1px solid var(--rule);
+    max-width: 480px; margin-left: auto; margin-right: auto;
+  }
+  .newsletter .form-area p { font-size: 15px; }
+  .newsletter .form-area a:not(.btn) { color: var(--cream); }
+
+  /* CONTACT */
+  .contact { background: var(--cream); color: var(--navy); }
+  .contact h2 { color: var(--navy); }
+  .contact p { font-size: 18px; line-height: 1.7; }
+  .contact .form-wrap { max-width: 520px; margin: 36px auto 0; }
+  .contact label { display:block; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; opacity:0.55; margin:18px 0 6px; }
+  .contact input, .contact textarea { width:100%; padding:12px 14px; border:1px solid var(--rule-dark); background:transparent; color:var(--navy); font-family:inherit; font-size:16px; box-sizing:border-box; }
+  .contact input:focus, .contact textarea:focus { outline:none; border-color:var(--navy); }
+  .contact textarea { min-height:130px; resize:vertical; }
+  .contact .center { text-align:center; }
+  .contact button.btn-on-cream { margin-top:24px; cursor:pointer; }
+  .contact .or { text-align:center; margin-top:26px; font-size:15px; opacity:0.75; }
+  .contact .or a { color:var(--navy); font-style:italic; }
+
+  /* FOOTER */
+  footer {
+    background: var(--cream); color: var(--navy);
+    padding: 60px 24px 40px; text-align: center;
+    border-top: 1px solid var(--rule-dark);
+  }
+  footer .wordmark { font-size: 12px; opacity: 0.7; }
+  footer .footer-meta { margin-top: 24px; font-size: 13px; opacity: 0.55; }
+  footer .footer-meta a { color: var(--navy); text-decoration: none; margin: 0 8px; }
+  footer .footer-meta a:hover { text-decoration: underline; }
+
+  /* Publisher Tabs */
+  .pub-tabs {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+    margin: 44px 0 0; padding: 0;
+    position: relative; left: 50%; transform: translateX(-50%);
+    width: min(1120px, 94vw); max-width: none;
+  }
+  .pub-tab {
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 7px;
+    width: 145px;
+    font-family: 'Lora', Georgia, serif; font-size: 11.5px;
+    letter-spacing: 0.04em; text-transform: uppercase;
+    background: rgba(27,34,64,0.045);
+    border: 1px solid rgba(27,34,64,0.16);
+    border-radius: 12px;
+    color: var(--navy); padding: 13px 8px 11px; cursor: pointer;
+    transition: background .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+    white-space: nowrap;
+  }
+  /* small chevron hints the tab opens its shelf below */
+  .pub-tab::after {
+    content: ""; width: 7px; height: 7px; margin-top: 3px;
+    border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+    transform: rotate(45deg); opacity: 0.4;
+    transition: transform .25s ease, opacity .25s ease;
+  }
+  .pub-tab:hover {
+    background: rgba(27,34,64,0.09); border-color: rgba(27,34,64,0.4);
+    transform: translateY(-2px); box-shadow: 0 8px 18px rgba(27,34,64,0.10);
+  }
+  .pub-tab.active {
+    background: #fff; border-color: var(--navy);
+    box-shadow: 0 10px 24px rgba(27,34,64,0.14);
+  }
+  .pub-tab.active::after { transform: rotate(-135deg); opacity: 0.85; }
+  .pub-tab.active img,
+  .pub-tab.active > span:first-child { opacity: 1 !important; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .tab-desc {
+    text-align: center; font-style: italic; font-size: 17px;
+    opacity: 0.65; margin: 32px auto 0; max-width: 540px;
+  }
+  .coming-soon {
+    font-size: 12px; letter-spacing: 0.15em;
+    text-transform: uppercase; opacity: 0.4;
+  }
+  .book-hook {
+    font-size: 14px; font-style: italic; opacity: 0.6;
+    line-height: 1.55; margin: 6px 0 10px; padding: 0 2px;
+  }
+
+  /* ── LIGHTBOX ── */
+  .lightbox {
+    display: none; position: fixed; inset: 0; z-index: 1000;
+    background: rgba(27,34,64,0.88);
+    align-items: flex-start; justify-content: center;
+    padding: 24px; overflow-y: auto;
+  }
+  .lightbox.open { display: flex; }
+  .lb-inner {
+    background: var(--cream); max-width: 520px; width: 100%;
+    margin: auto; padding: 40px 24px 32px; position: relative;
+  }
+  .lb-close {
+    position: absolute; top: 14px; right: 18px;
+    background: none; border: none; font-size: 24px;
+    color: var(--navy); opacity: 0.4; cursor: pointer; padding: 4px 8px;
+    transition: opacity 0.2s;
+  }
+  .lb-close:hover { opacity: 1; }
+  .lb-title { font-size: 22px; font-style: italic; font-weight: 400; margin-bottom: 4px; }
+  .lb-sub {
+    font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+    opacity: 0.4; margin-bottom: 28px;
+  }
+  .lb-pages { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
+  .lb-page {
+    background: white; border: 1px solid rgba(27,34,64,0.12);
+    padding: 20px 20px 14px; display: flex; flex-direction: column; min-height: 220px;
+    position: relative;
+  }
+  /* Real image mode */
+  .lb-page.has-image { padding: 0; min-height: 0; }
+  .lb-page.has-image img { width: 100%; display: block; }
+  /* Simulated page */
+  .lb-page .page-label {
+    font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase;
+    opacity: 0.35; margin-bottom: 14px;
+  }
+  .lb-page .page-prompt { font-size: 14px; font-style: italic; opacity: 0.7; line-height: 1.6; margin-bottom: 14px; }
+  .lb-page .page-lines { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
+  .lb-page .page-line { height: 1px; background: rgba(120,130,165,0.3); margin-bottom: 20px; }
+  .lb-page .page-hedera { font-style: italic; font-size: 14px; opacity: 0.18; text-align: center; padding-top: 4px; }
+  .lb-footer {
+    border-top: 1px solid rgba(27,34,64,0.15); padding-top: 18px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .lb-footer .lb-note { font-size: 13px; font-style: italic; opacity: 0.5; }
+  .lb-footer a {
+    color: var(--navy); font-size: 12px; letter-spacing: 0.14em;
+    text-transform: uppercase; text-decoration: none;
+    border-bottom: 1px solid currentColor; padding-bottom: 2px;
+    align-self: flex-start;
+  }
+
+  /* Responsive */
+  @media (max-width: 720px) {
+    .books-grid { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+    .books-grid-2 { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+    .books-grid-4 { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 80px 20px; }
+    p.lead { font-size: 19px; }
+    .pub-tabs { gap: 8px; }
+    .pub-tab { width: calc(50% - 6px); padding: 12px 8px; font-size: 11.5px; letter-spacing: 0.04em; }
+    .books-grid { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
+    .books-grid-2 { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
+    .books-grid-4 { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
+    .lb-inner { padding: 40px 18px 28px; }
+  }
+
+  /* ══════════ 2026 refresh: futuristic-calm layer ══════════ */
+  :root { --accent: #C6A450; }
+  @media (prefers-reduced-motion: no-preference){
+    .reveal{ opacity:0; transform:translateY(24px);
+      transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in{ opacity:1; transform:none; }
+  }
+  /* Aurora depth behind the navy hero */
+  .hero{ position:relative; overflow:hidden; }
+  .hero::before{
+    content:''; position:absolute; inset:-25%; z-index:0; pointer-events:none;
+    background:
+      radial-gradient(38% 32% at 24% 20%, rgba(126,138,205,0.26), transparent 70%),
+      radial-gradient(42% 38% at 80% 28%, rgba(198,164,80,0.14), transparent 72%),
+      radial-gradient(55% 48% at 58% 104%, rgba(70,86,150,0.30), transparent 72%);
+    filter: blur(8px); animation: aurora 26s ease-in-out infinite alternate;
+  }
+  @keyframes aurora{ from{transform:translate3d(-2%,-1%,0) scale(1);} to{transform:translate3d(2%,2%,0) scale(1.08);} }
+  .hero > *{ position:relative; z-index:1; }
+  /* soft top glow on cream sections */
+  .books::before, .for-teams::before{
+    content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
+    background: radial-gradient(62% 42% at 50% -4%, rgba(255,255,255,0.55), transparent 60%);
+  }
+  .books > .container, .for-teams > .container, .for-teams > .narrow{ position:relative; z-index:1; }
+  /* premium hover-lift on the 3D book covers */
+  .book{ transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+  .book:hover{ transform: translateY(-12px); }
+  .book-cover img{ transition: filter .45s ease, transform .45s cubic-bezier(.2,.7,.2,1) !important; }
+  /* gentle permanent shadow so covers (esp. pale cream Pawline ones) lift off the cream page */
+  .book-cover img{ filter: drop-shadow(0 13px 20px rgba(27,34,64,0.15)); }
+  .book:hover .book-cover img{ filter: drop-shadow(0 30px 44px rgba(27,34,64,0.30)); }
+  /* smoother tab-panel entrance */
+  .tab-panel.active{ animation: panelIn .6s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes panelIn{ from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:none;} }
+  .pub-tab{ border-radius: 12px; }
+  /* softer, modern buttons + links */
+  .btn{ border-radius: 999px; }
+  .book a{ display:inline-block; transition: letter-spacing .3s ease, opacity .2s ease; }
+  .book a:hover{ letter-spacing: 0.18em; }
+  /* ══════════ conversion + trust layer (2026) ══════════ */
+  .trust-strip{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px 26px;
+    margin:28px auto 0; max-width:820px; font-size:12px; letter-spacing:.14em;
+    text-transform:uppercase; opacity:.62; }
+  .trust-strip span{ display:inline-flex; align-items:center; gap:9px; white-space:nowrap; }
+  .trust-strip span::before{ content:""; width:5px; height:5px; border-radius:50%;
+    background:var(--accent,#C6A450); display:inline-block; }
+  .book a[href*="amazon"]::after{ content:"Printed in the UK · Sold & shipped by Amazon";
+    display:block; margin-top:9px; font-size:11px; letter-spacing:.06em; text-transform:none;
+    opacity:.42; font-style:italic; }
+  .gift-note{ display:inline-block; margin-top:10px; font-size:12px; letter-spacing:.16em;
+    text-transform:uppercase; color:var(--accent,#C6A450); opacity:.9; }
+  .gift-note::before{ content:"\2661\00a0\00a0"; }
+  /* FAQ */
+  .faq{ background:var(--cream); color:var(--navy); }
+  .faq .container{ max-width:760px; }
+  .faq h2{ text-align:center; }
+  .faq .faq-list{ margin-top:40px; }
+  .faq details{ border-top:1px solid var(--rule-dark); padding:20px 2px; }
+  .faq details:last-child{ border-bottom:1px solid var(--rule-dark); }
+  .faq summary{ cursor:pointer; font-size:19px; list-style:none; display:flex;
+    justify-content:space-between; align-items:center; gap:20px; }
+  .faq summary::-webkit-details-marker{ display:none; }
+  .faq summary::after{ content:"+"; font-size:26px; opacity:.45; line-height:1; }
+  .faq details[open] summary::after{ content:"\2013"; }
+  .faq details p{ margin-top:14px; opacity:.75; line-height:1.7; font-size:16px; }
+
+  /* ═══════════════════════════════════════════════════════════
+     NIGHTSHELF — calm, modern, futuristic dark theme (2026)
+     Overrides the light palette site-wide. No markup changes.
+     ═══════════════════════════════════════════════════════════ */
+  :root{ --ink:#0C0F22; --ink2:#121633; --glow-indigo:rgba(120,134,220,.30); }
+  html{ background:#0C0F22; }
+  body{
+    color:#E8E4D6;
+    background:
+      radial-gradient(40% 30% at 18% 6%, rgba(110,122,205,.16), transparent 70%),
+      radial-gradient(42% 30% at 86% 20%, rgba(198,164,80,.08), transparent 72%),
+      radial-gradient(60% 46% at 50% 118%, rgba(60,74,150,.20), transparent 72%),
+      linear-gradient(180deg,#0C0F22 0%,#0F1330 46%,#0C1026 100%);
+    background-attachment:fixed;
+  }
+  /* faint star-grid texture across the whole page */
+  body::before{
+    content:''; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.5;
+    background-image:radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size:40px 40px;
+    -webkit-mask-image:radial-gradient(92% 72% at 50% 16%, #000, transparent 86%);
+            mask-image:radial-gradient(92% 72% at 50% 16%, #000, transparent 86%);
+  }
+  /* every section rides the shared dark background */
+  .hero, .books, .about, .for-teams, .faq, .newsletter, .contact, footer{
+    background:transparent; color:#E8E4D6;
+  }
+  .books::before, .for-teams::before{ background:none !important; }
+  h1, h2, h3{ color:#F3EEE2; }
+  .hero h1{ color:#F6F1E4; }
+  .about h2, .for-teams h2, .faq h2, .contact h2, .newsletter h2, .books h2{ color:#F6F1E4; }
+  .about p, .for-teams p, .contact p, .newsletter p{ color:rgba(232,228,214,.74); }
+  p.lead, .hero p.lead{ color:rgba(232,228,214,.68); }
+  .hero .wordmark{ color:#C6A450; }
+  .books .section-label, .tab-desc, .coming-soon{ color:#9AA0C8; }
+  /* buttons → warm gold, calm glow */
+  .btn-primary, .btn-on-cream, .contact button.btn-on-cream{
+    background:linear-gradient(180deg,#E8CE86,#C6A450); color:#0C0F22 !important;
+    border:none; box-shadow:0 0 42px rgba(198,164,80,.30);
+  }
+  .btn-primary:hover, .btn-on-cream:hover{ background:linear-gradient(180deg,#EFD895,#CBAA55); color:#0C0F22; opacity:1; }
+  .btn{ border-color:rgba(232,228,214,.45); }
+  /* imprint ribbon → glass chips; navy marks flipped light so they read on dark */
+  .pub-tab{ background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.16); color:#D9D6C7; }
+  .pub-tab:hover{ background:rgba(255,255,255,.10); border-color:rgba(255,255,255,.34); box-shadow:0 10px 26px rgba(0,0,0,.35); }
+  .pub-tab.active{ background:rgba(198,164,80,.16); border-color:#C6A450; color:#F6EFDD; box-shadow:0 0 30px rgba(198,164,80,.22); }
+  .pub-tab img{ filter:brightness(0) invert(.88); opacity:.85; }
+  .pub-tab.active img{ filter:brightness(0) invert(1); opacity:1 !important; }
+  .pub-tab > span:first-child{ color:inherit; }
+  /* book covers float on a soft glow, no card */
+  .book-cover{ isolation:isolate; }
+  .book-cover::before{
+    content:''; position:absolute; left:50%; top:52%; width:122%; height:80%;
+    transform:translate(-50%,-50%); z-index:0; pointer-events:none;
+    background:radial-gradient(closest-side, var(--glow-indigo), transparent 70%); filter:blur(14px);
+  }
+  .book-cover img{ position:relative; z-index:1; filter:drop-shadow(0 22px 32px rgba(0,0,0,.6)) !important; }
+  .book:hover .book-cover img{ filter:drop-shadow(0 30px 46px rgba(0,0,0,.72)) !important; }
+  .book-cover.clickable:hover{ box-shadow:none; }
+  .book h3{ color:#F3EEE2; }
+  .book .meta{ color:#9AA0C8; opacity:1; }
+  .book a{ color:#E8E4D6; }
+  .book a:hover{ color:#E8CE86; opacity:1; }
+  .book a[href*="amazon"]::after{ color:rgba(232,228,214,.5); }
+  .trust-strip{ color:rgba(232,228,214,.6); }
+  /* forms + inputs */
+  .newsletter .form-area{ border-color:rgba(255,255,255,.16); background:rgba(255,255,255,.03); }
+  .newsletter .form-area a:not(.btn){ color:#E8CE86; }
+  .contact input, .contact textarea{ border-color:rgba(255,255,255,.18); color:#E8E4D6; background:rgba(255,255,255,.04); }
+  .contact input:focus, .contact textarea:focus{ border-color:#C6A450; }
+  .contact label{ color:#9AA0C8; }
+  .contact .or, .contact .or a{ color:#C9C6B8; }
+  .for-teams a.email{ color:#E8CE86; }
+  /* FAQ */
+  .faq details{ border-color:rgba(255,255,255,.12) !important; }
+  .faq summary{ color:#F3EEE2; }
+  .faq summary::after{ color:#C6A450; opacity:.85; }
+  .faq details p{ color:rgba(232,228,214,.72); }
+  /* footer */
+  footer{ border-top:1px solid rgba(255,255,255,.08); color:#9AA0C8; }
+  footer .footer-meta a{ color:#C9C6B8; }
+  /* "Look inside" lightbox stays a light paper card with dark, readable text */
+  .lb-inner{ color:#231F18; }
+  .lb-inner .lb-title, .lb-inner .lb-sub, .lb-inner .lb-page,
+  .lb-inner .page-label, .lb-inner .page-prompt, .lb-inner .page-hedera,
+  .lb-inner .lb-note, .lb-close, .lb-footer a{ color:#231F18; }
+  .lb-page{ background:#fff; }
+  .lb-page .page-body{ font-family:'Lora',Georgia,serif; font-size:17px; font-style:italic;
+    line-height:1.6; color:#2A251E; padding:6px 2px 18px; }
+  /* Feather "look inside": cover + what-it-is + one real sample page */
+  .lb-cover{ text-align:center; margin-bottom:2px; }
+  .lb-cover img{ height:210px; width:auto; filter:drop-shadow(0 16px 26px rgba(60,48,32,.32)); }
+  .lb-about{ font-family:'Lora',Georgia,serif; font-size:15.5px; line-height:1.62; color:#3a342a; margin:18px 2px 22px; }
+  .lb-sample{ background:#fff; border:1px solid rgba(27,34,64,0.12); border-radius:6px; padding:22px 22px 20px; }
+  .lb-sample .page-label{ margin-bottom:12px; }
+  .lb-sample .page-body{ font-family:'Lora',Georgia,serif; font-style:normal; font-size:16px; line-height:1.6; color:#2A251E; padding:0; }
+  .science-box{ margin:16px 0 16px; padding:14px 16px; border-left:3px solid #B23A48;
+    background:rgba(178,58,72,0.06); font-size:14px; line-height:1.55; color:#43292c; }
+  .science-label{ display:block; font-family:system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+    font-weight:800; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#B23A48; margin-bottom:6px; }
+  .lb-quote{ font-family:'Lora',Georgia,serif; font-style:italic; font-size:18px; color:#231F18; text-align:center; margin-top:4px; }
+  /* tighten the space between the hero and the books section */
+  .books{ padding-top:44px; }
+  /* About as a handwritten note from the studio */
+  .about .note{ font-family:'Caveat', cursive; font-weight:400;
+    font-size:clamp(27px,3.4vw,35px); line-height:1.5; color:#EDE7D6;
+    max-width:620px; margin:30px auto 0; text-align:center; }
+  .about .sign{ font-family:'Parisienne', cursive;
+    font-size:clamp(31px,4vw,40px); color:#E8CE86; margin-top:24px; line-height:1.15; text-align:center; }
+  /* keep hero aurora above the global grid */
+  .hero{ background:transparent; }
+  /* fade the hero's glow out at the bottom so there is no seam into the section below */
+  .hero::before{
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 52%,transparent 92%);
+            mask-image:linear-gradient(180deg,#000 0%,#000 52%,transparent 92%);
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="logo-h"><img src="images/inkline-logo-stacked-white.png" alt="Inkline Studio" width="170" style="width:170px;max-width:50vw;height:auto;display:block;margin:0 auto 28px"></div>
+    <h1>Calm books, paper journals, and quiet planners.</h1>
+    <p class="lead">For people who'd rather think than be optimised.<br>Designed in the United Kingdom.</p>
+    <div>
+      <a href="#books" class="btn btn-primary">See the books</a>
+      <a href="/gifts/" class="btn btn-primary" style="margin-left:12px;">Gift ideas</a>
+    </div>
+    <div class="hedera">&#10087;</div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section class="books" id="books">
+  <div class="container">
+    <div class="section-label">Our Books</div>
+    <h2>Six imprints. One quiet shelf.</h2>
+    <p class="narrow" style="text-align: center; opacity: 0.75; margin-bottom: 0;">
+      Journals, planners, puzzles, nature books, and funny gift books &mdash; designed in the United Kingdom.
+    </p>
+
+    <p class="narrow" style="text-align:center;font-size:14px;font-style:italic;opacity:0.45;margin-top:16px;margin-bottom:0;">Choose a press to explore each range.</p>
+
+    <!-- Publisher Tabs -->
+    <div class="pub-tabs" role="tablist">
+      <button class="pub-tab active" data-tab="featured" role="tab"><span style="display:block;height:32px;line-height:32px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="vertical-align:middle;opacity:0.85;"><rect x="3" y="3" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.6"/></svg></span><span>Featured</span></button>
+      <button class="pub-tab" data-tab="inkline" role="tab"><img src="images/logo-inkline.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Inkline Studio</span></button>
+      <button class="pub-tab" data-tab="pawline" role="tab"><img src="images/logo-pawline.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Pawline Press</span></button>
+      <button class="pub-tab" data-tab="kettle" role="tab"><img src="images/logo-kettle.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Kettle Press</span></button>
+      <button class="pub-tab" data-tab="heather" role="tab"><img src="images/logo-heather.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Heather Press</span></button>
+      <button class="pub-tab" data-tab="tinderwick" role="tab"><img src="images/logo-tinderwick.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Tinderwick Press</span></button>
+      <button class="pub-tab" data-tab="feather" role="tab"><img src="images/logo-feather.png" alt="" style="height:32px;width:auto;opacity:0.7;"><span>Feather Press</span></button>
+    </div>
+
+    <!-- Featured selection (homepage default) -->
+    <div class="tab-panel active" id="tab-featured">
+      <p class="tab-desc">New: <strong>100 Incredible True Stories</strong>, a gift book with 100 true cases and 1 fake to spot, for doctors, nurses, police and firefighters. Plus Christmas quiz books and a handbook for student paramedics. Choose a press above to explore the full range.</p>
+      <div class="books-grid">
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-doctors-truestories-3d.png" alt="100 Incredible True Stories from Doctors">
+          </div>
+          <h3>100 Incredible True Stories from Doctors</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HV2W6CJQ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-police-truestories-3d.png" alt="100 Incredible True Stories from the Police">
+          </div>
+          <h3>100 Incredible True Stories from the Police</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HV37DP23" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-nurses-truestories-3d.png" alt="100 Incredible True Stories from Nurses">
+          </div>
+          <h3>100 Incredible True Stories from Nurses</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HVXVNG61" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-firefighters-truestories-3d.png" alt="100 Incredible True Stories from Firefighters">
+          </div>
+          <h3>100 Incredible True Stories from Firefighters</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HVY31B9F" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-paramedicquiz')"><img src="images/tinderwick-paramedicquiz-3d.png" alt="The Great Paramedic Quiz Book"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Great Paramedic Quiz Book</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HS8Q7HDJ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-nursequiz')"><img src="images/tinderwick-nursequiz-3d.png" alt="The Great Nurse Quiz Book"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Great Nurse Quiz Book</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSM76ZK9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-firefighterquiz')"><img src="images/tinderwick-firefighterquiz-3d.png" alt="The Great Firefighter Quiz Book"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Great Firefighter Quiz Book</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSMBYZQS" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-studentparamedic')"><img src="images/tinderwick-studentparamedic-3d.png" alt="The Student Paramedic&rsquo;s Handbook"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Student Paramedic&rsquo;s Handbook</h3>
+          <div class="meta">Tinderwick Press</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSBMDJ2Z" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Inkline Studio -->
+    <div class="tab-panel" id="tab-inkline">
+      <p class="tab-desc">Calm journals and quiet planners. Cream paper, navy type, no app required.</p>
+      <div class="books-grid">
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b1')">
+            <img src="images/book1-3d.png" alt="The Calm Semester Planner">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Semester Planner</h3>
+          <p class="book-hook">Weekly and monthly spreads for the full term. No hustle culture, no productivity guilt.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GYS4TT25" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b2')">
+            <img src="images/book2-3d.png" alt="The Calm Exam Season Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Exam Season Journal</h3>
+          <p class="book-hook">Six weeks of daily pages. For the student who wants to think clearly, not just tick boxes.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GYYKN64L" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b3')">
+            <img src="images/book3-3d.png" alt="The Calm Reading Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Reading Journal</h3>
+          <p class="book-hook">A spread for each book you read. No streak counter. No five-star rating system.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GZKDNTY3" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b4')">
+            <img src="images/book4-3d.png" alt="The Calm Work Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Work Journal</h3>
+          <p class="book-hook">Weekly spreads and project pages for your working life. No productivity rhetoric.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GZKWSWPC" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b5')">
+            <img src="images/book5-3d.png" alt="The Calm Restart Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Restart Journal</h3>
+          <p class="book-hook">For the planner you keep abandoning. Undated single-page entries — start whenever you're ready.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GZZ6FBNB" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b6')">
+            <img src="images/book6-3d.png" alt="The Calm Sunday Planner">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Sunday Planner</h3>
+          <p class="book-hook">The Sunday evening reset. One weekly spread to clear your head before the week begins.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0GZZ6Z1Y4" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b7')">
+            <img src="images/book7-3d.png" alt="The Calm Garden Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Garden Journal</h3>
+          <p class="book-hook">Monthly spreads and noticing pages. For the gardener who wants to remember what they grew.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H1PR62VZ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b8')">
+            <img src="images/book8-3d.png" alt="The Calm Comeback Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Comeback Journal</h3>
+          <p class="book-hook">For recovery, rest, or re-entry. Space to arrive slowly without needing to explain yourself.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H1PV3D5T" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('b9')">
+            <img src="images/book9-3d.png" alt="The Calm Movement Journal">
+            <div class="peek-hint">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg>
+              <span>Peek inside</span>
+            </div>
+          </div>
+          <h3>The Calm Movement Journal</h3>
+          <p class="book-hook">Log what you did and how it felt. Not performance tracking — just noticing.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2L53JBF" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Pawline Press -->
+    <div class="tab-panel" id="tab-pawline">
+      <p class="tab-desc">Journals for pet owners who pay attention. Cream paper, warm brown type.</p>
+      <p class="gift-note">Made to be gifted</p>
+      <div class="books-grid-4">
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw1')"><img src="images/pawline-1-3d.png" alt="The Dog Life Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Dog Life Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2LP3FQC" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw2')"><img src="images/pawline-2-3d.png" alt="The Cat Life Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Cat Life Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2MW9R8V" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw3')"><img src="images/pawline-3-3d.png" alt="The New Puppy Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The New Puppy Journal</h3>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2MWSH77" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw4')"><img src="images/pawline-4-3d.png" alt="The New Kitten Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The New Kitten Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2QNVJFZ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw5')"><img src="images/pawline-5-3d.png" alt="The Dog Walking Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Dog Walking Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2QCVDDH" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw6')"><img src="images/pawline-6-3d.png" alt="The New Rescue Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The New Rescue Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2RXSK8W" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw7')"><img src="images/pawline-7-3d.png" alt="The Training Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Training Journal</h3>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2RS7HRD" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('pw8')"><img src="images/pawline-8-3d.png" alt="The Senior Pet Journal"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>The Senior Pet Journal</h3>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2RQ9F6G" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kettle Press -->
+    <div class="tab-panel" id="tab-kettle">
+      <p class="tab-desc">Large print puzzle books. No timer, no score, no app. Word search, sudoku, cryptograms, riddles, and the all-Kakuro collection.</p>
+      <div class="books-grid-4">
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k1')">
+            <img src="images/kettle-1-3d.png" alt="The Calm Puzzle Collection Vol 1">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">18 word searches, 20 sudoku, 10 cryptograms, riddles and tongue twisters. Large print throughout.</p>
+          <div class="meta">Volume One &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2XJLCK7" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k2')">
+            <img src="images/kettle-2-3d.png" alt="The Calm Puzzle Collection Vol 2">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">100 fresh large print puzzles. No repeats from Volume One. The same quiet format.</p>
+          <div class="meta">Volume Two &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H2XPB62R" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k3')">
+            <img src="images/kettle-3-3d.png" alt="The Calm Puzzle Collection Vol 3">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">Something good to do with an afternoon. All new puzzles, 8.5 &times; 11 large print.</p>
+          <div class="meta">Volume Three &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H3977BGX" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k4')">
+            <img src="images/kettle-4-3d.png" alt="The Calm Puzzle Collection Vol 4">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">The puzzle you come back to. You do not have to finish it.</p>
+          <div class="meta">Volume Four &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H39BSCM6" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k5')">
+            <img src="images/kettle-5-3d.png" alt="The Calm Puzzle Collection Vol 5">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">33 word searches, 28 sudoku, 16 cryptograms, riddles and tongue twisters. Large print.</p>
+          <div class="meta">Volume Five &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H55BYXY9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k6')">
+            <img src="images/kettle-6-3d.png" alt="The Calm Puzzle Collection Vol 6">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">British Seaside themed. Now includes Kakuro. All large print, all new puzzles.</p>
+          <div class="meta">Volume Six &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H4W44YGY" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k7')">
+            <img src="images/kettle-7-3d.png" alt="The Calm Puzzle Collection Vol 7">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">British Countryside themed. Word search, sudoku, cryptograms, kakuro. Large print.</p>
+          <div class="meta">Volume Seven &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H4VR55CW" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k8')">
+            <img src="images/kettle-8-3d.png" alt="The Calm Puzzle Collection Vol 8">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">British Towns themed. A quiet hour wherever you are. All large print puzzles.</p>
+          <div class="meta">Volume Eight &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H4VYYWDZ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k9')">
+            <img src="images/kettle-9-3d.png" alt="The Calm Puzzle Collection Vol 9">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">Home and Garden themed. Word search, sudoku, cryptograms, kakuro. All new puzzles.</p>
+          <div class="meta">Volume Nine &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H4VXT7DH" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('k10')">
+            <img src="images/kettle-10-3d.png" alt="The Calm Puzzle Collection Vol 10">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Calm Puzzle Collection</h3>
+          <p class="book-hook">British Seasons and Memory themed. Completes the series. Large print throughout.</p>
+          <div class="meta">Volume Ten &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H4W58PM8" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+
+      <div class="section-label" style="margin-top:80px;">The Calm Kakuro Collection</div>
+      <p class="tab-desc" style="margin-top:8px;">Just the number puzzle, all on its own. Large print, easy to hard.</p>
+      <div class="books-grid-4">
+
+        <div class="book">
+          <div class="book-cover"><img src="images/kakuro-1-3d.png" alt="The Calm Kakuro Collection Volume One"></div>
+          <h3>The Calm Kakuro Collection</h3>
+          <p class="book-hook">100 large print Kakuro puzzles: easy, medium and hard. The number puzzle, all on its own.</p>
+          <div class="meta">Volume One &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H571VTZF" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover"><img src="images/kakuro-2-3d.png" alt="The Calm Kakuro Collection Volume Two"></div>
+          <h3>The Calm Kakuro Collection</h3>
+          <p class="book-hook">100 fresh Kakuro puzzles. No repeats from Volume One. The same quiet format.</p>
+          <div class="meta">Volume Two &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H577VSVD" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover"><img src="images/kakuro-3-3d.png" alt="The Calm Kakuro Collection Volume Three"></div>
+          <h3>The Calm Kakuro Collection</h3>
+          <p class="book-hook">Another 100 large print Kakuro. Something good to do with a quiet hour.</p>
+          <div class="meta">Volume Three &middot; Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H575F7S9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Heather Press -->
+    <div class="tab-panel" id="tab-heather">
+      <p class="tab-desc">Drawing and colouring books for the British natural world. A ghost guide on every spread &mdash; no blank page to face.</p>
+      <div class="books-grid-2">
+        <div class="book">
+          <div class="book-cover"><img src="images/heather-collection-3d.png" alt="The Botanical Collection"></div>
+          <h3>The Botanical Collection</h3>
+          <p class="book-hook">Five books in one: flowers, trees, scenery and animals, plus a bonus volume of Victorian glasshouses. 256 pages to draw and colour.</p>
+          <div class="meta">Hardback &amp; paperback &middot; 256 pages</div>
+          <a href="https://www.amazon.co.uk/dp/B0HNSTR8B8" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('h1')">
+            <img src="images/heather-1-3d.png" alt="Botanical Flowers Vol 1">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Botanical Flowers</h3>
+          <p class="book-hook">Fifteen British wildflowers. A drawing guide and colouring page for each one. No experience required.</p>
+          <div class="meta">A Drawing &amp; Colouring Book &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H3LLWNR8" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('h2')">
+            <img src="images/heather-2-3d.png" alt="Botanical Trees Vol 2">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Botanical Trees</h3>
+          <p class="book-hook">Fifteen British trees &mdash; Oak, Beech, Silver Birch, Wild Cherry. Draw it, then colour it.</p>
+          <div class="meta">A Drawing &amp; Colouring Book &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H3NKZ73V" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('h3')">
+            <img src="images/heather-3-3d.png" alt="Botanical Scenery Vol 3">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Botanical Scenery</h3>
+          <p class="book-hook">Fifteen British landscapes &mdash; coastal cliffs, chalk downs, ancient woodland, moorland.</p>
+          <div class="meta">A Drawing &amp; Colouring Book &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H3Q1PFWZ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('h4')">
+            <img src="images/heather-4-3d.png" alt="Botanical Animals Vol 4">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Botanical Animals</h3>
+          <p class="book-hook">Fifteen British animals &mdash; Red Fox, Barn Owl, Otter, Kingfisher. Each one in its own habitat.</p>
+          <div class="meta">A Drawing &amp; Colouring Book &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H3Q79CLY" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tinderwick Press -->
+    <div class="tab-panel" id="tab-tinderwick">
+      <p class="tab-desc">Gift books for the people who keep everything running: funny ones with one inside joke per profession, and true-story books with 100 real cases and 1 fake to find.</p>
+      <p class="gift-note">The gift that gets a laugh, or a good story</p>
+      <div class="books-grid">
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-doctors-truestories-3d.png" alt="100 Incredible True Stories from Doctors">
+          </div>
+          <h3>100 Incredible True Stories from Doctors</h3>
+          <p class="book-hook">Brave surgeons, brilliant discoveries and strange but true tales from medicine. 100 true cases, 1 fake. Can you spot it?</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HV2W6CJQ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-police-truestories-3d.png" alt="100 Incredible True Stories from the Police">
+          </div>
+          <h3>100 Incredible True Stories from the Police</h3>
+          <p class="book-hook">Heroic rescues, brilliant detectives and strange but true tales. 100 true cases, 1 fake. Can you spot it?</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HV37DP23" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-nurses-truestories-3d.png" alt="100 Incredible True Stories from Nurses">
+          </div>
+          <h3>100 Incredible True Stories from Nurses</h3>
+          <p class="book-hook">Brave heroes, medical firsts and strange but true tales from the ward. 100 true cases, 1 fake. Can you spot it?</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HVXVNG61" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover">
+            <img src="images/tinderwick-firefighters-truestories-3d.png" alt="100 Incredible True Stories from Firefighters">
+          </div>
+          <h3>100 Incredible True Stories from Firefighters</h3>
+          <p class="book-hook">Brave crews, clever inventions and strange but true tales. 100 true cases, 1 fake. Can you spot it?</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HVY31B9F" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-nurse')">
+            <img src="images/tinderwick-nurse-3d.png" alt="101 Things Only Nurses Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Nurses Will Find Funny</h3>
+          <p class="book-hook">For the nurses who carry a lot and deserve to laugh about it.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H8SQ6QM7" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-doctor')">
+            <img src="images/tinderwick-doctor-3d.png" alt="101 Things Only Doctors Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Doctors Will Find Funny</h3>
+          <p class="book-hook">For everyone who has survived an on-call rota.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H8SL6ZH2" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-police')">
+            <img src="images/tinderwick-police-3d.png" alt="101 Things Only Police Officers Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Police Officers Will Find Funny</h3>
+          <p class="book-hook">For everyone who has survived a night shift.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H8SKT2T8" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-paramedic')">
+            <img src="images/tinderwick-paramedic-3d.png" alt="101 Things Only Paramedics Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Paramedics Will Find Funny</h3>
+          <p class="book-hook">For the first through the door.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H8Z4NBYB" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-teacher')">
+            <img src="images/tinderwick-teacher-3d.png" alt="101 Things Only Teachers Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Teachers Will Find Funny</h3>
+          <p class="book-hook">For everyone who has survived a Sunday-night marking pile.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0H8Z2RMZ5" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-vet')">
+            <img src="images/tinderwick-vet-3d.png" alt="101 Things Only Vets Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Vets Will Find Funny</h3>
+          <p class="book-hook">For everyone who has heard &ldquo;he has never bitten anyone before&rdquo;.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HMP7NRP9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-firefighter')">
+            <img src="images/tinderwick-firefighter-3d.png" alt="101 Things Only Firefighters Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only Firefighters Will Find Funny</h3>
+          <p class="book-hook">For everyone who has said &ldquo;it was just the toast&rdquo;. It is always just the toast.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HNJPM4G9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-it')">
+            <img src="images/tinderwick-it-3d.png" alt="101 Things Only IT People Will Find Funny">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>101 Things Only IT People Will Find Funny</h3>
+          <p class="book-hook">For the one who has said &ldquo;have you tried turning it off and on again?&rdquo; a thousand times.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HMPCCK8Q" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-nightshift')">
+            <img src="images/tinderwick-nightshift-3d.png" alt="The Night Shift Survival Guide for Nurses">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The Night Shift Survival Guide for Nurses</h3>
+          <p class="book-hook">How to sleep, eat, stay well and stay sane on 12-hour nights.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HLL7QV7C" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-newdoctor')">
+            <img src="images/tinderwick-newdoctor-3d.png" alt="The New Doctor&rsquo;s Survival Guide">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>The New Doctor&rsquo;s Survival Guide</h3>
+          <p class="book-hook">Everything they need to get through FY1 that medical school did not teach.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HLY3NWBB" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-paramedicquiz')">
+            <img src="images/tinderwick-paramedicquiz-3d.png" alt="The Great Paramedic Quiz Book">
+          </div>
+          <h3>The Great Paramedic Quiz Book</h3>
+          <p class="book-hook">226 fun questions for the crew room, with the story behind every answer.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HS8Q7HDJ" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-nursequiz')">
+            <img src="images/tinderwick-nursequiz-3d.png" alt="The Great Nurse Quiz Book">
+          </div>
+          <h3>The Great Nurse Quiz Book</h3>
+          <p class="book-hook">219 fun questions for the ward Christmas party, with the story behind every answer.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSM76ZK9" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-firefighterquiz')">
+            <img src="images/tinderwick-firefighterquiz-3d.png" alt="The Great Firefighter Quiz Book">
+          </div>
+          <h3>The Great Firefighter Quiz Book</h3>
+          <p class="book-hook">219 fun questions for the station quiz, with the story behind every answer.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSMBYZQS" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-studentparamedic')">
+            <img src="images/tinderwick-studentparamedic-3d.png" alt="The Student Paramedic&rsquo;s Handbook">
+          </div>
+          <h3>The Student Paramedic&rsquo;s Handbook</h3>
+          <p class="book-hook">What the lectures don&rsquo;t teach: uni, placements and the first year on the road.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HSBMDJ2Z" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('t-nursecolouring')">
+            <img src="images/tinderwick-nursecolouring-3d.png" alt="Nurse Colouring Book">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Nurse Colouring Book</h3>
+          <p class="book-hook">52 funny colouring pages only nurses will get. Ten calm minutes after a long shift.</p>
+          <div class="meta">Paperback &middot; &pound;11.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HMJLHKFC" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feather Press -->
+    <div class="tab-panel" id="tab-feather">
+      <p class="tab-desc">Little pep-talk gift books for life's big moments. A warm, steady voice and the real psychology of why it helps, one page at a time.</p>
+      <p class="gift-note">For the moment someone needs it</p>
+      <div class="books-grid">
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf1')"><img src="images/feather-deepbreath-3d.png" alt="Deep Breath"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath</h3>
+          <p class="book-hook">Little pep-talks for life's big moments, backed by real psychology. A calm voice for the exact day someone needs it.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HHWZ7V9Z" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf2')"><img src="images/feather-newmums-3d.png" alt="Deep Breath: For New Mums"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath: For New Mums</h3>
+          <p class="book-hook">For the overwhelming, wonderful early days. A steady voice for a new or expecting mum, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HHJX99BR" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf3')"><img src="images/feather-retire-3d.png" alt="Deep Breath: Before You Retire"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath: Before You Retire</h3>
+          <p class="book-hook">For the last day and the new chapter. A calm voice for anyone about to retire, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HHNBSP5V" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf4')"><img src="images/feather-grandparent-3d.png" alt="Deep Breath: Becoming a Grandparent"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath: Becoming a Grandparent</h3>
+          <p class="book-hook">For the news, the waiting and the new name. A warm voice for a grandparent-to-be, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HJ8GYNQC" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf5')"><img src="images/feather-exams-3d.png" alt="Deep Breath: Before Your Exams"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath: Before Your Exams</h3>
+          <p class="book-hook">For revision that will not start and the morning of the paper. Steady, practical encouragement, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HJ8J5D4J" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf6')"><img src="images/feather-newschool-3d.png" alt="Deep Breath: Starting a New School"><div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div></div>
+          <h3>Deep Breath: Starting a New School</h3>
+          <p class="book-hook">For the night before and the first morning. A kind, calm voice for a new school, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HJ8K9K93" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+        <div class="book">
+          <div class="book-cover clickable" onclick="openLb('bf7')">
+            <img src="images/feather-999crews-3d.png" alt="Deep Breath: For 999 Crews">
+            <div class="peek-hint"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="#F5EFE0" stroke-width="1.2"/><line x1="6" y1="3" x2="6" y2="9" stroke="#F5EFE0" stroke-width="1.2"/><line x1="3" y1="6" x2="9" y2="6" stroke="#F5EFE0" stroke-width="1.2"/></svg><span>Peek inside</span></div>
+          </div>
+          <h3>Deep Breath: For 999 Crews</h3>
+          <p class="book-hook">For the hardest shifts and the drive home. A steady voice for paramedics and ambulance staff, backed by real psychology.</p>
+          <div class="meta">Paperback &middot; &pound;9.99</div>
+          <a href="https://www.amazon.co.uk/dp/B0HLY77F6G" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="narrow">
+    <div class="wordmark">A note from the studio</div>
+    <p class="note">Inkline Studio is a small studio of designers here in Britain. We draw, set and make every book ourselves, the kind we would keep on our own shelves. If one of ours finds its way onto yours, thank you. It means more than you know.</p>
+    <div class="sign">The Inkline Studio team</div>
+    <div class="hedera">&#10087;</div>
+  </div>
+</section>
+
+<!-- FOR TEAMS -->
+<section class="for-teams" id="for-teams">
+  <div class="narrow">
+    <div class="section-label" style="text-align: center; font-size: 13px; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0.6; margin-bottom: 12px;">For Teams</div>
+    <h2>Buying for your team?</h2>
+    <p>Order 10 or more of our books for &pound;6.50 each, delivered anywhere in the UK. Mix and match any titles. Perfect for wards, stations, staff rooms and office Secret Santa. Order by the end of November for Christmas.</p>
+    <p>For larger orders of the Calm Work Journal and the rest of the series, including custom inserts on 100+, just ask.</p>
+    <div class="center">
+      <a class="email" href="/gifts/buying-for-your-team">See team prices</a> &middot; <a class="email" href="mailto:hello@inklinestudio.co.uk?subject=Team%20order%20enquiry">hello@inklinestudio.co.uk</a>
+    </div>
+  </div>
+</section>
+
+<!-- GIFT IDEAS -->
+<section class="gift-ideas" id="gift-ideas" style="padding:72px 0;text-align:center;"><style>
+.gift-ideas .gi-label{font-size:13px;letter-spacing:.25em;text-transform:uppercase;opacity:.6;margin-bottom:12px}
+.gi-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;max-width:1040px;margin:8px auto 0;padding:0 4px}
+.gi-card{width:176px;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#F5EFE0;background:rgba(245,239,224,.08);border:1px solid rgba(227,194,122,.25);border-radius:14px;padding:18px 10px 16px;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.gi-card:hover{transform:translateY(-3px);border-color:rgba(227,194,122,.6);background:rgba(245,239,224,.09)}
+.gi-img{height:150px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:14px}
+.gi-img img{height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.gi-t{font-size:17px;line-height:1.3;min-height:2.6em;display:flex;align-items:center;justify-content:center}
+.gi-go{margin-top:6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#E3C27A}
+@media(max-width:600px){.gi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0 16px}.gi-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}.gi-card{width:auto;padding:14px 8px 12px}.gi-img{height:118px;margin-bottom:10px}.gi-t{font-size:15px}.gi-go{font-size:10.5px;letter-spacing:.1em}}
+</style>
+  <div class="container">
+    <div class="gi-label">Gift Ideas</div>
+    <h2>Who are you buying for?</h2>
+    <p style="max-width:620px;margin:16px auto 32px;opacity:.85;">Thoughtful, funny and calm gift books, sorted by the person you're buying for.</p>
+    <div class="gi-grid"><a class="gi-card" href="/gifts/christmas-gifts-under-10"><span class="gi-img"><img src="/images/gi-christmas-gifts-under-10.webp" alt="Christmas gifts under £10" loading="lazy" width="200" height="320"></span><span class="gi-t">Christmas gifts under £10</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/buying-for-your-team"><span class="gi-img"><img src="/images/gi-buying-for-your-team.webp" alt="Buying for your team" loading="lazy" width="200" height="320"></span><span class="gi-t">Buying for your team</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-nurses"><span class="gi-img"><img src="/images/gi-gifts-for-nurses.webp" alt="Gifts for nurses" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for nurses</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-doctors"><span class="gi-img"><img src="/images/gi-gifts-for-doctors.webp" alt="Gifts for doctors" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for doctors</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-paramedics"><span class="gi-img"><img src="/images/gi-gifts-for-paramedics.webp" alt="Gifts for paramedics" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for paramedics</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-police-officers"><span class="gi-img"><img src="/images/gi-gifts-for-police-officers.webp" alt="Gifts for police officers" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for police officers</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-teachers"><span class="gi-img"><img src="/images/gi-gifts-for-teachers.webp" alt="Gifts for teachers" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for teachers</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/secret-santa-gifts-under-10"><span class="gi-img"><img src="/images/gi-secret-santa-gifts-under-10.webp" alt="Secret Santa under £10" loading="lazy" width="200" height="320"></span><span class="gi-t">Secret Santa under £10</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/retirement-gifts"><span class="gi-img"><img src="/images/gi-retirement-gifts.webp" alt="Retirement gifts" loading="lazy" width="200" height="320"></span><span class="gi-t">Retirement gifts</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/new-mum-gifts"><span class="gi-img"><img src="/images/gi-new-mum-gifts.webp" alt="New mum gifts" loading="lazy" width="200" height="320"></span><span class="gi-t">New mum gifts</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-grandparents"><span class="gi-img"><img src="/images/gi-gifts-for-grandparents.webp" alt="Gifts for grandparents" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for grandparents</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/large-print-puzzle-books"><span class="gi-img"><img src="/images/gi-large-print-puzzle-books.webp" alt="Large print puzzle books" loading="lazy" width="200" height="320"></span><span class="gi-t">Large print puzzle books</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-dog-and-cat-lovers"><span class="gi-img"><img src="/images/gi-gifts-for-dog-and-cat-lovers.webp" alt="Gifts for pet lovers" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for pet lovers</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/exam-good-luck-gifts"><span class="gi-img"><img src="/images/gi-exam-good-luck-gifts.webp" alt="Exam good luck gifts" loading="lazy" width="200" height="320"></span><span class="gi-t">Exam good luck gifts</span><span class="gi-go">See the gifts &rarr;</span></a><a class="gi-card" href="/gifts/gifts-for-gardeners-and-artists"><span class="gi-img"><img src="/images/gi-gifts-for-gardeners-and-artists.webp" alt="Gifts for gardeners and artists" loading="lazy" width="200" height="320"></span><span class="gi-t">Gifts for gardeners and artists</span><span class="gi-go">See the gifts &rarr;</span></a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-label" style="text-align:center;font-size:13px;letter-spacing:0.25em;text-transform:uppercase;opacity:0.6;margin-bottom:12px;">Good to know</div>
+    <h2>Questions, quietly answered.</h2>
+    <div class="faq-list">
+      <details>
+        <summary>What paper are the books printed on?</summary>
+        <p>Paper is chosen to suit each book: warm cream stock for the journals and planners, and bright white where a design needs it, such as the colouring and puzzle books. Printed by Amazon and shipped from within the UK.</p>
+      </details>
+      <details>
+        <summary>Are the journals dated?</summary>
+        <p>Most of our journals are undated, so you can start on any day and pick them back up whenever you like &mdash; no guilt about skipped weeks. The planners follow a term or a week; the puzzle and colouring books aren&rsquo;t dated at all.</p>
+      </details>
+      <details>
+        <summary>What size are they?</summary>
+        <p>Generous, comfortable paperback sizes with room to write. The large-print puzzle books are 8.5 &times; 11 inches, chosen so the type stays easy on the eyes.</p>
+      </details>
+      <details>
+        <summary>How do I buy, and can I return one?</summary>
+        <p>Every book is sold and shipped by Amazon, so you get their delivery speed, secure checkout and easy returns. Tap &ldquo;Find on Amazon&rdquo; on any cover to see it on Amazon.co.uk.</p>
+      </details>
+      <details>
+        <summary>Do you do bulk or gift orders?</summary>
+        <p>Yes &mdash; for teams of 25 or more we offer direct bulk pricing, with custom inserts on orders of 100+. Drop us a line at <a href="mailto:hello@inklinestudio.co.uk?subject=Bulk%20order%20enquiry" style="color:inherit;">hello@inklinestudio.co.uk</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="narrow">
+    <div class="wordmark" style="color: var(--cream);">Newsletter</div>
+    <h2>The Calm Mini Planner.</h2>
+    <p style="font-size: 19px;">A free 4-page printable planner. Three priorities, one daily focus, one quiet pause page. No app. No subscription. Yours forever.</p>
+    <div class="form-area">
+      <p>
+        <a class="btn btn-primary" href="https://inkline-studio-wvsst1.subscriberpage.io" target="_blank" rel="noopener">Get the free planner</a>
+      </p>
+    </div>
+    <div class="hedera">&#10087;</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="narrow">
+    <div class="section-label" style="text-align:center; font-size:13px; letter-spacing:0.25em; text-transform:uppercase; opacity:0.6; margin-bottom:12px;">Contact</div>
+    <h2 style="text-align:center;">Get in touch.</h2>
+    <p style="text-align:center;">Questions, bulk orders, press, or just to say hello. We read every message.</p>
+    <div class="form-wrap">
+      <form onsubmit="event.preventDefault();var f=this;var b=f.querySelector('button');b.textContent='Sending…';b.disabled=true;fetch('https://formsubmit.co/ajax/hello@inklinestudio.co.uk',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New enquiry from inklinestudio.co.uk',Name:f.cname.value,Email:f.cemail.value,Message:f.cmsg.value})}).then(function(r){return r.json()}).then(function(){f.style.display='none';document.getElementById('contactThanks').style.display='block';}).catch(function(){b.textContent='Send message';b.disabled=false;alert('Something went wrong. Please email hello@inklinestudio.co.uk directly.');});return false;">
+        <label for="cname">Name</label>
+        <input id="cname" name="cname" type="text" required>
+        <label for="cemail">Email</label>
+        <input id="cemail" name="cemail" type="email" required>
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" name="cmsg" required></textarea>
+        <div class="center"><button class="btn btn-on-cream" type="submit">Send message</button></div>
+      </form>
+      <div id="contactThanks" style="display:none; text-align:center; font-size:18px; padding:18px 0;">Thank you &mdash; your message is on its way. We&rsquo;ll reply to your email soon.</div>
+      <div class="or">or email us directly at <a href="mailto:hello@inklinestudio.co.uk">hello@inklinestudio.co.uk</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <img src="images/inkline-logo-horizontal-navy.png" alt="Inkline Studio" width="210" style="width:210px;height:auto;display:block;margin:0 auto 18px">
+    <div class="footer-meta">
+      <a href="mailto:hello@inklinestudio.co.uk">hello@inklinestudio.co.uk</a>
+      &middot;
+      <a href="https://www.instagram.com/inklinestudiouk/" target="_blank" rel="noopener">Instagram</a>
+      &middot;
+      <a href="https://www.tiktok.com/@inklinestudiouk" target="_blank" rel="noopener">TikTok</a>
+      &middot;
+      <a href="https://uk.pinterest.com/inklinestudiouk/" target="_blank" rel="noopener">Pinterest</a>
+      &middot;
+      <a href="/gifts/">Gift ideas</a>
+    </div>
+    <div class="footer-meta" style="margin-top: 12px;">
+      &copy; 2026 Inkline Studio &middot; Designed in the United Kingdom
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLbOutside(event)">
+  <div class="lb-inner" id="lb-inner">
+    <button class="lb-close" onclick="closeLb()">&times;</button>
+    <div class="lb-title" id="lb-title"></div>
+    <div class="lb-sub" id="lb-sub"></div>
+    <div class="lb-pages" id="lb-pages"></div>
+    <div class="lb-footer">
+      <span class="lb-note" id="lb-note">Cream paper &middot; Navy serif &middot; Undated</span>
+      <a id="lb-amazon" href="#" target="_blank" rel="noopener">Find on Amazon &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Tab switching
+  document.querySelectorAll('.pub-tab').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.pub-tab').forEach(function(b) { b.classList.remove('active'); });
+      document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Lightbox data
+  // To add real interior images: place JPGs in images/interior/
+  // and update the 'images' array for each book (path relative to site root)
+  var BOOKS = {
+    b1: { title: 'The Calm Semester Planner', sub: 'Book One', asin: 'B0GYS4TT25',
+      images: [], // e.g. ['images/interior/book1-p1.jpg','images/interior/book1-p2.jpg','images/interior/book1-p3.jpg']
+      pages: [
+        { label: 'Weekly spread', prompt: 'This week\u2019s focus.' },
+        { label: 'Exam tracker', prompt: 'What needs doing. What can wait.' },
+        { label: 'Pause page', prompt: 'One thing that went well.' }
+      ]
+    },
+    b2: { title: 'The Calm Exam Season Journal', sub: 'Book Two', asin: 'B0GYYKN64L',
+      images: [],
+      pages: [
+        { label: 'Daily entry', prompt: 'What I\u2019m working on today.' },
+        { label: 'Subject log', prompt: 'Hours. Energy. What clicked.' },
+        { label: 'Rest page', prompt: 'This is enough for today.' }
+      ]
+    },
+    b3: { title: 'The Calm Reading Journal', sub: 'Book Three', asin: 'B0GZKDNTY3',
+      images: [],
+      pages: [
+        { label: 'Reading spread', prompt: 'The book. Where I am. What stayed with me.' },
+        { label: 'Pause page', prompt: 'Books I started and set down \u2014 without shame.' },
+        { label: 'Anti-checklist', prompt: 'Not a goal. Just a record.' }
+      ]
+    },
+    b4: { title: 'The Calm Work Journal', sub: 'Book Four', asin: 'B0GZKWSWPC',
+      images: [],
+      pages: [
+        { label: 'Weekly spread', prompt: 'The work. Not the optics.' },
+        { label: 'Project page', prompt: 'What this is for. What it isn\u2019t.' },
+        { label: 'Quarterly pause', prompt: 'What I\u2019m protecting.' }
+      ]
+    },
+    b5: { title: 'The Calm Restart Journal', sub: 'Book Five', asin: 'B0GZZ6FBNB',
+      images: [],
+      pages: [
+        { label: 'Daily entry', prompt: 'Begin again. No day number.' },
+        { label: 'Hello again', prompt: 'Start here. The page doesn\u2019t know you left.' },
+        { label: 'Anti-shame pause', prompt: 'The pattern, not the streak.' }
+      ]
+    },
+    b6: { title: 'The Calm Sunday Planner', sub: 'Book Six', asin: 'B0GZZ6Z1Y4',
+      images: [],
+      pages: [
+        { label: 'Looking back', prompt: 'The week behind.' },
+        { label: 'Looking ahead', prompt: 'The week ahead.' },
+        { label: 'Seasonal opener', prompt: 'A quiet hour before the week begins.' }
+      ]
+    },
+    b7: { title: 'The Calm Garden Journal', sub: 'Book Seven', asin: 'B0H1PR62VZ',
+      images: [],
+      pages: [
+        { label: 'Monthly opener', prompt: 'What the garden is doing.' },
+        { label: 'Noticing spread', prompt: 'What I noticed this month.' },
+        { label: 'Seasonal pause', prompt: 'What the garden taught me.' }
+      ]
+    },
+    b8: { title: 'The Calm Comeback Journal', sub: 'Book Eight', asin: 'B0H1PV3D5T',
+      images: [],
+      pages: [
+        { label: 'Arriving', prompt: 'Where you land.' },
+        { label: 'Quiet weeks', prompt: 'The slow ones. The in-between ones.' },
+        { label: 'Slow re-entry', prompt: 'What you\u2019re protecting.' }
+      ]
+    },
+    b9: { title: 'The Calm Movement Journal', sub: 'Book Nine', asin: 'B0H2L53JBF',
+      images: [],
+      pages: [
+        { label: 'Movement log', prompt: 'What I did. How it felt.' },
+        { label: 'Body check', prompt: 'Not performance. Just noticing.' },
+        { label: 'Rest page', prompt: 'Rest is part of it.' }
+      ]
+    },
+    // Pawline Press
+    pw1: { title: 'The Dog Life Journal', sub: 'Pawline Press', asin: 'B0H2LP3FQC',
+      images: ['images/interior/pawline/p1-01-who.jpg','images/interior/pawline/p1-02-week.jpg','images/interior/pawline/p1-03-funny.jpg'], pages: []
+    },
+    pw2: { title: 'The Cat Life Journal', sub: 'Pawline Press', asin: 'B0H2MW9R8V',
+      images: ['images/interior/pawline/p2-01-who.jpg','images/interior/pawline/p2-02-week.jpg','images/interior/pawline/p2-03-funny.jpg'], pages: []
+    },
+    pw3: { title: 'The New Puppy Journal', sub: 'Pawline Press', asin: 'B0H2MWSH77',
+      images: ['images/interior/pawline/p3-01-who.jpg','images/interior/pawline/p3-02-week.jpg','images/interior/pawline/p3-03-funny.jpg'], pages: []
+    },
+    pw4: { title: 'The New Kitten Journal', sub: 'Pawline Press', asin: 'B0H2QNVJFZ',
+      images: ['images/interior/pawline/p4-01-who.jpg','images/interior/pawline/p4-02-week.jpg','images/interior/pawline/p4-03-funny.jpg'], pages: []
+    },
+    pw5: { title: 'The Dog Walking Journal', sub: 'Pawline Press', asin: 'B0H2QCVDDH',
+      images: ['images/interior/pawline/p5-01-who.jpg','images/interior/pawline/p5-02-week.jpg','images/interior/pawline/p5-03-funny.jpg'], pages: []
+    },
+    pw6: { title: 'The New Rescue Journal', sub: 'Pawline Press', asin: 'B0H2RXSK8W',
+      images: ['images/interior/pawline/p6-01-who.jpg','images/interior/pawline/p6-02-week.jpg','images/interior/pawline/p6-03-funny.jpg'], pages: []
+    },
+    pw7: { title: 'The Training Journal', sub: 'Pawline Press', asin: 'B0H2RS7HRD',
+      images: ['images/interior/pawline/p7-01-who.jpg','images/interior/pawline/p7-02-week.jpg','images/interior/pawline/p7-03-funny.jpg'], pages: []
+    },
+    pw8: { title: 'The Senior Pet Journal', sub: 'Pawline Press', asin: 'B0H2RQ9F6G',
+      images: ['images/interior/pawline/p8-01-who.jpg','images/interior/pawline/p8-02-week.jpg','images/interior/pawline/p8-03-funny.jpg'], pages: []
+    },
+    // Kettle Press
+    k1: { title: 'The Calm Puzzle Collection', sub: 'Volume One · Kettle Press', asin: 'B0H2XJLCK7',
+      images: ['images/interior/kettle/v1-01-hero.jpg','images/interior/kettle/v1-02-inside.jpg','images/interior/kettle/v1-03-features.jpg'],
+      pages: []
+    },
+    k2: { title: 'The Calm Puzzle Collection', sub: 'Volume Two · Kettle Press', asin: 'B0H2XPB62R',
+      images: ['images/interior/kettle/v2-01-hero.jpg','images/interior/kettle/v2-02-inside.jpg','images/interior/kettle/v2-03-features.jpg'],
+      pages: []
+    },
+    k3: { title: 'The Calm Puzzle Collection', sub: 'Volume Three · Kettle Press', asin: 'B0H3977BGX',
+      images: ['images/interior/kettle/v3-01-hero.jpg','images/interior/kettle/v3-02-inside.jpg','images/interior/kettle/v3-03-features.jpg'],
+      pages: []
+    },
+    k4: { title: 'The Calm Puzzle Collection', sub: 'Volume Four · Kettle Press', asin: 'B0H39BSCM6',
+      images: [], pages: [
+        { label: 'Word search', prompt: 'Themed word search, large print.' },
+        { label: 'Sudoku', prompt: 'Gentle, moderate, or challenging.' },
+        { label: 'Cryptogram', prompt: 'Decode the phrase, one letter at a time.' }
+      ]
+    },
+    k5: { title: 'The Calm Puzzle Collection', sub: 'Volume Five · Kettle Press', asin: 'B0H55BYXY9',
+      images: [], pages: [
+        { label: 'Word search', prompt: '33 themed word searches, large print.' },
+        { label: 'Sudoku', prompt: '28 sudoku across three difficulty levels.' },
+        { label: 'Cryptogram', prompt: '16 cryptograms. Decode at your own pace.' }
+      ]
+    },
+    k6: { title: 'The Calm Puzzle Collection', sub: 'Volume Six · Kettle Press', asin: 'B0H4W44YGY',
+      images: [], pages: [
+        { label: 'British Seaside', prompt: 'Themed word searches, large print.' },
+        { label: 'Kakuro', prompt: 'New in Vol 6 — 8 kakuro puzzles.' },
+        { label: 'Cryptogram', prompt: 'Short phrases to decode, one letter at a time.' }
+      ]
+    },
+    k7: { title: 'The Calm Puzzle Collection', sub: 'Volume Seven · Kettle Press', asin: 'B0H4VR55CW',
+      images: [], pages: [
+        { label: 'British Countryside', prompt: 'Themed word searches, large print.' },
+        { label: 'Sudoku', prompt: '28 sudoku across three difficulty levels.' },
+        { label: 'Kakuro', prompt: '8 kakuro puzzles. A quiet challenge.' }
+      ]
+    },
+    k8: { title: 'The Calm Puzzle Collection', sub: 'Volume Eight · Kettle Press', asin: 'B0H4VYYWDZ',
+      images: [], pages: [
+        { label: 'British Towns', prompt: 'Themed word searches, large print.' },
+        { label: 'Sudoku', prompt: '28 sudoku across three difficulty levels.' },
+        { label: 'Kakuro', prompt: '8 kakuro puzzles. All answers at the back.' }
+      ]
+    },
+    k9: { title: 'The Calm Puzzle Collection', sub: 'Volume Nine · Kettle Press', asin: 'B0H4VXT7DH',
+      images: [], pages: [
+        { label: 'Home and Garden', prompt: 'Themed word searches, large print.' },
+        { label: 'Sudoku', prompt: '28 sudoku across three difficulty levels.' },
+        { label: 'Kakuro', prompt: '8 kakuro puzzles. No timer. No score.' }
+      ]
+    },
+    k10: { title: 'The Calm Puzzle Collection', sub: 'Volume Ten · Kettle Press', asin: 'B0H4W58PM8',
+      images: [], pages: [
+        { label: 'British Seasons', prompt: 'Themed word searches, large print.' },
+        { label: 'Sudoku', prompt: '28 sudoku across three difficulty levels.' },
+        { label: 'Kakuro', prompt: '8 kakuro puzzles. Completes the series.' }
+      ]
+    },
+    // Heather Press
+    h1: { title: 'Botanical Flowers', sub: 'Volume One · Heather Press', asin: 'B0H3LLWNR8',
+      images: ['images/interior/heather/v1-01-hero.jpg','images/interior/heather/v1-02-inside.jpg','images/interior/heather/v1-03-features.jpg'],
+      pages: []
+    },
+    h2: { title: 'Botanical Trees', sub: 'Volume Two · Heather Press', asin: 'B0H3NKZ73V',
+      images: ['images/interior/heather/v2-01-hero.jpg','images/interior/heather/v2-02-inside.jpg','images/interior/heather/v2-03-features.jpg'],
+      pages: []
+    },
+    h3: { title: 'Botanical Scenery', sub: 'Volume Three · Heather Press', asin: 'B0H3Q1PFWZ',
+      images: ['images/interior/heather/v3-01-hero.jpg','images/interior/heather/v3-02-inside.jpg','images/interior/heather/v3-03-features.jpg'],
+      pages: []
+    },
+    h4: { title: 'Botanical Animals', sub: 'Volume Four · Heather Press', asin: 'B0H3Q79CLY',
+      images: ['images/interior/heather/v4-01-hero.jpg','images/interior/heather/v4-02-inside.jpg','images/interior/heather/v4-03-features.jpg'],
+      pages: []
+    },
+    't-nurse': { title: '101 Things Only Nurses Will Find Funny', sub: 'Tinderwick Press', asin: 'B0H8SQ6QM7',
+      images: ['images/interior/tw-nurse-p1.png','images/interior/tw-nurse-p2.png'], pages: [] },
+    't-doctor': { title: '101 Things Only Doctors Will Find Funny', sub: 'Tinderwick Press', asin: 'B0H8SL6ZH2',
+      images: ['images/interior/tw-doctor-p1.png','images/interior/tw-doctor-p2.png'], pages: [] },
+    't-police': { title: '101 Things Only Police Officers Will Find Funny', sub: 'Tinderwick Press', asin: 'B0H8SKT2T8',
+      images: ['images/interior/tw-police-p1.png','images/interior/tw-police-p2.png'], pages: [] },
+    't-paramedic': { title: '101 Things Only Paramedics Will Find Funny', sub: 'Tinderwick Press', asin: 'B0H8Z4NBYB',
+      images: ['images/interior/tw-paramedic-p1.png','images/interior/tw-paramedic-p2.png'], pages: [] },
+    't-teacher': { title: '101 Things Only Teachers Will Find Funny', sub: 'Tinderwick Press', asin: 'B0H8Z2RMZ5',
+      images: ['images/interior/tw-teacher-p1.png','images/interior/tw-teacher-p2.png'], pages: [] },
+    't-vet': { title: '101 Things Only Vets Will Find Funny', sub: 'Tinderwick Press', asin: 'B0HMP7NRP9',
+      images: ['images/interior/tw-vet-p1.jpg','images/interior/tw-vet-p2.jpg','images/interior/tw-vet-p3.jpg'], pages: [] },
+    't-firefighter': { title: '101 Things Only Firefighters Will Find Funny', sub: 'Tinderwick Press', asin: 'B0HNJPM4G9',
+      images: ['images/interior/tw-firefighter-p1.jpg','images/interior/tw-firefighter-p2.jpg','images/interior/tw-firefighter-p3.jpg'], pages: [] },
+    't-it': { title: '101 Things Only IT People Will Find Funny', sub: 'Tinderwick Press', asin: 'B0HMPCCK8Q',
+      images: ['images/interior/tw-it-p1.jpg','images/interior/tw-it-p2.jpg','images/interior/tw-it-p3.jpg'], pages: [] },
+    't-nightshift': { title: 'The Night Shift Survival Guide for Nurses', sub: 'Tinderwick Press', asin: 'B0HLL7QV7C',
+      images: ['images/interior/tw-nightshift-p1.jpg','images/interior/tw-nightshift-p2.jpg','images/interior/tw-nightshift-p3.jpg'], pages: [] },
+    't-newdoctor': { title: 'The New Doctor\u2019s Survival Guide', sub: 'Tinderwick Press', asin: 'B0HLY3NWBB',
+      images: ['images/interior/tw-newdoctor-p1.jpg','images/interior/tw-newdoctor-p2.jpg','images/interior/tw-newdoctor-p3.jpg'], pages: [] },
+    't-paramedicquiz': { title: 'The Great Paramedic Quiz Book', sub: 'Tinderwick Press', asin: 'B0HS8Q7HDJ',
+      images: ['images/interior/tw-paramedicquiz-p1.jpg','images/interior/tw-paramedicquiz-p2.jpg','images/interior/tw-paramedicquiz-p3.jpg'], pages: [] },
+    't-nursequiz': { title: 'The Great Nurse Quiz Book', sub: 'Tinderwick Press', asin: 'B0HSM76ZK9',
+      images: ['images/interior/tw-nursequiz-p1.jpg','images/interior/tw-nursequiz-p2.jpg','images/interior/tw-nursequiz-p3.jpg'], pages: [] },
+    't-firefighterquiz': { title: 'The Great Firefighter Quiz Book', sub: 'Tinderwick Press', asin: 'B0HSMBYZQS',
+      images: ['images/interior/tw-firefighterquiz-p1.jpg','images/interior/tw-firefighterquiz-p2.jpg','images/interior/tw-firefighterquiz-p3.jpg'], pages: [] },
+    't-studentparamedic': { title: 'The Student Paramedic\u2019s Handbook', sub: 'Tinderwick Press', asin: 'B0HSBMDJ2Z',
+      images: ['images/interior/tw-studentparamedic-p1.jpg','images/interior/tw-studentparamedic-p2.jpg','images/interior/tw-studentparamedic-p3.jpg'], pages: [] },
+    't-nursecolouring': { title: 'Nurse Colouring Book', sub: 'Tinderwick Press', asin: 'B0HMJLHKFC',
+      images: ['images/interior/tw-nursecolouring-p1.jpg','images/interior/tw-nursecolouring-p2.jpg','images/interior/tw-nursecolouring-p3.jpg'], pages: [] },
+    'bf1': { kind: 'feather', title: 'Deep Breath', sub: 'Feather Press', asin: 'B0HHWZ7V9Z',
+      cover: 'images/feather-deepbreath-3d.png',
+      about: 'Not a book you read cover to cover. You keep it close and open to the one page that matches the day you are having. What makes it more than nice words: every page pairs a bit of encouragement with the actual psychology of why it is true.',
+      sample: {
+        moment: 'The job interview',
+        talk: 'They already like you enough to give up an afternoon for you, so the hard part is done. You do not have to be perfect. You have to be someone they would want a cup of tea with.',
+        science: 'Harvard’s Alison Wood Brooks had nervous people say two words out loud before performing: “I’m excited.” They did measurably better than those who tried to calm down, because excitement and nerves are the same racing engine pointed at a nicer thought.',
+        quote: 'They are hoping I’m the one.'
+      }
+    },
+    'bf2': { kind: 'feather', title: 'Deep Breath: For New Mums', sub: 'Feather Press', asin: 'B0HHJX99BR',
+      cover: 'images/feather-newmums-3d.png',
+      about: 'A steady little voice for the overwhelming, wonderful early days. Kept in a bag or by the cot, it opens to the moment you are in, and every page backs its encouragement with the psychology of why it is true.',
+      sample: {
+        moment: 'Telling your partner',
+        talk: 'There is no perfect way to say it, and there does not need to be. The moment makes itself. However it comes out, that is the right way.',
+        science: 'Sharing big news with someone you trust actually settles the nervous system. We are built to feel calmer and braver in good company, so facing this together measurably lightens the load.',
+        quote: 'We start this as a team.'
+      }
+    },
+    'bf3': { kind: 'feather', title: 'Deep Breath: Before You Retire', sub: 'Feather Press', asin: 'B0HHNBSP5V',
+      cover: 'images/feather-retire-3d.png',
+      about: 'Not a book about pensions, and certainly not about fading out. A small, steady voice for one of the biggest changes a life can hold: the day the work stops and your time becomes your own. Each page pairs encouragement with the psychology behind it.',
+      sample: {
+        moment: 'Handing in your notice',
+        talk: 'Saying the words out loud makes it real, and real can wobble the knees even when it is right. You are not letting anyone down by claiming the years you earned.',
+        science: 'The nerves before a big, irreversible step are normal, and not a sign it is wrong. They are just your body reacting to change. A slow breath out steadies you enough to say the thing plainly, which is all this moment asks.',
+        quote: 'I am claiming the years I earned.'
+      }
+    },
+    'bf4': { kind: 'feather', title: 'Deep Breath: Becoming a Grandparent', sub: 'Feather Press', asin: 'B0HJ8GYNQC',
+      cover: 'images/feather-grandparent-3d.png',
+      about: 'A small, steady voice for the news, the long wait, and the new name you are about to be called. Not a baby manual, and not a joke about being old \u2014 a book for the person quietly working out what this chapter means. Each page pairs encouragement with the psychology behind it.',
+      sample: {
+        moment: 'The news',
+        talk: 'However the news arrives, it tends to land with a strange and wonderful jolt: a rush of joy, disbelief, and quite possibly a few tears you did not expect. There is no right way to feel. Whatever mix arrives for you is completely normal.',
+        science: 'Big life news triggers a flood of emotion and stress hormones all at once, which is why even joyful news can leave you tearful or overwhelmed. Feeling many things together is not confusion, it is your mind adjusting to a change that genuinely matters.',
+        quote: 'There is no right way to feel. There is only your way.'
+      }
+    },
+    'bf5': { kind: 'feather', title: 'Deep Breath: Before Your Exams', sub: 'Feather Press', asin: 'B0HJ8J5D4J',
+      cover: 'images/feather-exams-3d.png',
+      about: 'For the weeks when revision will not start, and the morning the paper finally arrives. Practical, kind and never preachy, it opens to the bit of exam season you are actually stuck in, and every page backs its encouragement with the psychology of why it works.',
+      sample: {
+        moment: 'When it all feels like too much to start',
+        talk: 'The hardest moment is often before you have even begun. So do not try to start with the mountain. Start with one small stone. Pick a single topic, set a timer for twenty minutes, and do just that.',
+        science: 'An overwhelming task freezes us because the brain cannot act on something too big to picture. Breaking it into one small, specific first step restores a sense of control and gets you moving, and motion, once started, is far easier to keep than to begin.',
+        quote: 'Don\u2019t start with the mountain. Start with one stone.'
+      }
+    },
+    'bf6': { kind: 'feather', title: 'Deep Breath: Starting a New School', sub: 'Feather Press', asin: 'B0HJ8K9K93',
+      cover: 'images/feather-newschool-3d.png',
+      about: 'For the night before, the first morning, and the week of not knowing anyone yet. A gift you can hand over without a speech, written to be read by the person actually doing the walking in. Each page pairs encouragement with the psychology behind it.',
+      sample: {
+        moment: 'The first morning',
+        talk: 'If your tummy is fluttery and you do not feel like going, that is not a sign something is wrong. That is your body getting you ready for something that matters. You do not have to feel brave to walk in. You only have to walk in.',
+        science: 'Nervous energy is your body releasing adrenaline to prepare you, the same response behind excitement. A slow breath out, longer than the breath in, switches on the body\u2019s calming system and settles a racing heart within a minute or two.',
+        quote: 'Brave is not the feeling. Brave is going anyway.'
+      }
+    },
+    'bf7': { kind: 'feather', title: 'Deep Breath: For 999 Crews', sub: 'Feather Press', asin: 'B0HLY77F6G',
+      cover: 'images/feather-999crews-3d.png',
+      about: 'Not a clinical guideline, and it will not tell you anything about airways or drug doses. A small, steady voice for the other half of the job: what it does to you, and how to keep going well. Every page pairs encouragement with the real psychology behind it.',
+      sample: {
+        moment: 'The drive home',
+        talk: 'After a long shift, especially nights, the drive home can be one of the most dangerous parts of your day. Take it seriously, the way you would take any other risk on the job. Getting home late is far better than not getting home.',
+        science: 'Fatigue slows reaction time and judgement in ways research has compared to the effects of alcohol, and tired drivers can slip into brief microsleeps without realising. A short nap and caffeine can help for a while, but only sleep truly restores alertness.',
+        quote: 'Late home beats not home.'
+      }
+    }
+  };
+
+  function openLb(id) {
+    var b = BOOKS[id];
+    document.getElementById('lb-title').textContent = b.title;
+    document.getElementById('lb-sub').textContent = b.sub;
+    document.getElementById('lb-note').textContent = (b.sub === 'Feather Press')
+      ? 'Feather Press · Little pep-talks, and the psychology behind them'
+      : 'Cream paper · Navy serif · Undated';
+    var amzEl = document.getElementById('lb-amazon');
+    if (b.asin) {
+      amzEl.href = 'https://www.amazon.co.uk/dp/' + b.asin;
+      amzEl.style.display = '';
+    } else {
+      amzEl.style.display = 'none';
+    }
+
+    var container = document.getElementById('lb-pages');
+    container.innerHTML = '';
+
+    if (b.kind === 'feather') {
+      var s = b.sample;
+      container.innerHTML =
+        '<div class="lb-cover"><img src="' + b.cover + '" alt="' + b.title + '"></div>' +
+        '<div class="lb-about">' + b.about + '</div>' +
+        '<div class="lb-sample">' +
+          '<div class="page-label">A sample page &middot; ' + s.moment + '</div>' +
+          '<div class="page-body">' + s.talk + '</div>' +
+          '<div class="science-box"><span class="science-label">The science bit</span>' + s.science + '</div>' +
+          '<div class="lb-quote">&ldquo;' + s.quote + '&rdquo;</div>' +
+        '</div>';
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      return;
+    }
+
+    var useImages = b.images && b.images.length > 0;
+    var items = useImages ? b.images : b.pages;
+
+    items.forEach(function(item) {
+      var pg = document.createElement('div');
+      if (useImages) {
+        pg.className = 'lb-page has-image';
+        var img = document.createElement('img');
+        img.src = item;
+        img.alt = b.title + ' interior page';
+        pg.appendChild(img);
+      } else if (item.body) {
+        pg.className = 'lb-page';
+        pg.innerHTML =
+          '<div class="page-label">' + item.label + '</div>' +
+          '<div class="page-body">' + item.body + '</div>' +
+          '<div class="page-hedera">&#10087;</div>';
+      } else {
+        pg.className = 'lb-page';
+        var lines = '';
+        for (var i = 0; i < 6; i++) { lines += '<div class="page-line"></div>'; }
+        pg.innerHTML =
+          '<div class="page-label">' + item.label + '</div>' +
+          '<div class="page-prompt">' + item.prompt + '</div>' +
+          '<div class="page-lines">' + lines + '</div>' +
+          '<div class="page-hedera">&#10087;</div>';
+      }
+      container.appendChild(pg);
+    });
+
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLb() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function closeLbOutside(e) {
+    if (e.target === document.getElementById('lightbox')) closeLb();
+  }
+
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLb(); });
+</script>
+
+<script>
+  // Scroll-reveal (headings + text, not the tab cards)
+  (function(){
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    var sel = 'section:not(.hero) h2, section:not(.hero) p.lead, .tab-desc, .about p, .for-teams p, .contact p, .newsletter p, .books .section-label';
+    document.querySelectorAll(sel).forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5726120d7cb54d48aa229cca29297e26"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
